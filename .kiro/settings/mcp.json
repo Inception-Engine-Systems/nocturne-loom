@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "nocturne-loom-teletext": {
+      "command": "node",
+      "args": [
+        "server/mcp_teletext_server.mjs"
+      ],
+      "disabled": false,
+      "autoApprove": [
+        "compile_teletext_page",
+        "audit_hamming_frame",
+        "export_tti_bundle"
+      ]
+    }
+  }
+}

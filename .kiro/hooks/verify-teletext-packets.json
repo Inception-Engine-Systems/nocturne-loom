@@ -1,0 +1,18 @@
+{
+  "name": "Verify Teletext Packets & Hamming Codec",
+  "version": "1.0.0",
+  "description": "Runs the Nocturne Loom automated codec, Hamming 8/4 FEC, and MCP round-trip test suite whenever source files are saved.",
+  "when": {
+    "type": "postFileSave",
+    "patterns": [
+      "src/**/*.mjs",
+      "server/**/*.mjs",
+      "web/**/*.mjs",
+      "tests/**/*.mjs"
+    ]
+  },
+  "then": {
+    "type": "runCommand",
+    "command": "node --test tests/nocturne_loom.test.mjs"
+  }
+}
