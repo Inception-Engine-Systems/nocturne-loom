@@ -4,9 +4,9 @@
 - **Tracks**: **Resurrection** + **Costume Contest**
 - **Project Title**: `Nocturne Loom`
 - **Tagline**: Resurrecting 1980s World System Teletext (40x24 CEEFAX mosaic framing + Hamming 8/4 parity) as a Midnight Phosphor incident-status and runbook broadcast studio built via Kiro Spec-Driven Development.
-- **Live Preview URL**: https://jaharoni.github.io/nocturne-loom/
-- **Reference Demo Video Slot**: https://youtu.be/WkAfq2tS6_E
-- **Public GitHub Repository**: https://github.com/jaharoni/nocturne-loom
+- **Live Preview URL**: https://inception-engine-systems.github.io/nocturne-loom/
+- **Demo Video (1080p60 Walkthrough)**: `demo/nocturne_loom_demo.mp4`
+- **GitHub Repository**: https://github.com/Inception-Engine-Systems/nocturne-loom
 
 ---
 
@@ -31,7 +31,7 @@ We built Nocturne Loom from scratch using Kiro Spec-Driven Development:
 
 ### Quick Start
 ```bash
-git clone https://github.com/jaharoni/nocturne-loom.git
+git clone https://github.com/Inception-Engine-Systems/nocturne-loom.git
 cd nocturne-loom
 npm test
 npm run mcp:selftest
