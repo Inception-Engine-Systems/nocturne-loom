@@ -1,0 +1,11 @@
+{
+  "schema": "ui-motion-calibration-v1",
+  "easing_curve": "cubic-bezier(0.5417, 0.6932, 0.5163, 0.4086)",
+  "layout_seed": "0xe9472bf7",
+  "spring_stops": [
+    0.282,
+    0.5247,
+    0.8299,
+    0.7409
+  ]
+}
