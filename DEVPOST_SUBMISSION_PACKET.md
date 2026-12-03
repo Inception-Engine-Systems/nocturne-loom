@@ -6,7 +6,7 @@
 - **Project Title**: `Nocturne Loom`
 - **Tagline**: Resurrecting 1980s World System Teletext (40x24 CEEFAX mosaic framing + Hamming 8/4 parity) as a Midnight Phosphor incident-status and runbook broadcast studio built via Kiro Spec-Driven Development.
 - **Live Preview URL**: https://inception-engine-systems.github.io/nocturne-loom/
-- **Demo Video (1080p Narrated Walkthrough)**: `demo/nocturne_loom_demo.mp4`
+- **Demo Video (1080p Narrated Walkthrough)**: https://youtu.be/EXu-obdX8p0 (`demo/nocturne_loom_demo.mp4`)
 - **GitHub Repository**: https://github.com/Inception-Engine-Systems/nocturne-loom
 
 ---

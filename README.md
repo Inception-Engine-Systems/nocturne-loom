@@ -5,7 +5,7 @@ Resurrecting 1980s **CEEFAX / World System Teletext** (`40x24` mosaic packet fra
 ## Quick Links & Zero-Login Local Play
 
 - **Live Preview (GitHub Pages)**: https://inception-engine-systems.github.io/nocturne-loom/
-- **Narrated Demo Video (1080p Walkthrough)**: `demo/nocturne_loom_demo.mp4`
+- **Narrated Demo Video (1080p Walkthrough)**: https://youtu.be/EXu-obdX8p0 (`demo/nocturne_loom_demo.mp4`)
 - **Standalone Browser Studio**: Open `web/index.html` over HTTP (for example `npx serve .` and visit `/web/`) with zero login and zero API keys required.
 - **Automated Verification**: `npm test` (14 automated `node:test` assertions), `npm run mcp:selftest`, and `npm run benchmark`.
 
