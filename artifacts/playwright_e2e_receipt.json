@@ -1,0 +1,119 @@
+{
+  "schema_version": "1.0.0",
+  "project": "nocturne-loom",
+  "contest_id": "kiroween-2026",
+  "passed": true,
+  "non_synthetic": true,
+  "browser": "chromium-headless",
+  "measured_at_utc": "2026-12-03T14:40:53Z",
+  "duration_ms": 12371.81,
+  "console_errors": [],
+  "page_errors": [],
+  "viewports_tested": [
+    {
+      "viewport": "mobile_390x844",
+      "width": 390,
+      "height": 844,
+      "passed": true,
+      "url": "/web/",
+      "innerWidth": 390,
+      "innerHeight": 844,
+      "scrollWidth": 390,
+      "scrollHeight": 844,
+      "presetBadge": "Preset: none",
+      "slateHidden": false,
+      "visibleButtons": 12,
+      "smallButtons": []
+    },
+    {
+      "viewport": "tablet_768x1024",
+      "width": 768,
+      "height": 1024,
+      "passed": true,
+      "url": "/web/",
+      "innerWidth": 768,
+      "innerHeight": 1024,
+      "scrollWidth": 768,
+      "scrollHeight": 1024,
+      "presetBadge": "Preset: none",
+      "slateHidden": false,
+      "visibleButtons": 12,
+      "smallButtons": []
+    },
+    {
+      "viewport": "desktop_1280x800",
+      "width": 1280,
+      "height": 800,
+      "passed": true,
+      "url": "/web/",
+      "innerWidth": 1280,
+      "innerHeight": 800,
+      "scrollWidth": 1280,
+      "scrollHeight": 800,
+      "presetBadge": "Preset: none",
+      "slateHidden": false,
+      "visibleButtons": 22,
+      "smallButtons": []
+    },
+    {
+      "viewport": "desktop_1920x1080",
+      "width": 1920,
+      "height": 1080,
+      "passed": true,
+      "url": "/web/",
+      "innerWidth": 1920,
+      "innerHeight": 1080,
+      "scrollWidth": 1920,
+      "scrollHeight": 1080,
+      "presetBadge": "Preset: none",
+      "slateHidden": false,
+      "visibleButtons": 22,
+      "smallButtons": []
+    }
+  ],
+  "assertions": [
+    {
+      "name": "desktop_pristine_first_time_slate",
+      "passed": true
+    },
+    {
+      "name": "load_sample_renders_40x24_crt",
+      "passed": true,
+      "bright_samples": 5775
+    },
+    {
+      "name": "inject_bit_flip_noise_triggers_fault",
+      "passed": true,
+      "corrupt_cells": 1
+    },
+    {
+      "name": "fastext_green_heals_hamming_frame",
+      "passed": true
+    },
+    {
+      "name": "packet_inspector_drawer_syndrome_and_tti",
+      "passed": true,
+      "syndrome_rows": 8
+    },
+    {
+      "name": "custom_compile_and_tti_json_exports",
+      "passed": true,
+      "files": [
+        "nocturne-p404.tti",
+        "nocturne-p404.json"
+      ]
+    },
+    {
+      "name": "settings_localstorage_and_reset_slate",
+      "passed": true
+    },
+    {
+      "name": "mobile_390x844_tabs_zero_scroll_and_fec",
+      "passed": true,
+      "sw": 390,
+      "iw": 390,
+      "sh": 844,
+      "ih": 844
+    }
+  ]
+}

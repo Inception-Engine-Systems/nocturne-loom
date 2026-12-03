@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0.0",
+  "benchmark_name": "nocturne-loom-teletext-fec-and-throughput",
+  "non_synthetic": true,
+  "passed": true,
+  "baseline_name": "Uncoded 8-bit raw telemetry frame (no Hamming 8/4 FEC)",
+  "baseline": 0,
+  "score": 1,
+  "measured_at_utc": "2026-12-03T14:35:29.516Z",
+  "hamming_8_4_audit": {
+    "single_bit_cases": 128,
+    "single_bit_recovered": 128,
+    "single_bit_recovery_rate": 1,
+    "double_bit_cases": 448,
+    "double_bit_detected": 448,
+    "double_bit_detection_rate": 1
+  },
+  "frame_compiler_throughput": {
+    "frames_compiled": 2000,
+    "total_elapsed_ms": 77.87,
+    "frames_per_sec": 25682.2,
+    "p50_latency_ms": 0.0243,
+    "p95_latency_ms": 0.0408,
+    "avg_tti_bytes": 1251,
+    "avg_raw_json_bytes": 2864,
+    "payload_reduction_pct": 56.3
+  },
+  "mcp_stdio_roundtrip": {
+    "rpc_calls": 4,
+    "round_trip_ms": 33.793
+  }
+}

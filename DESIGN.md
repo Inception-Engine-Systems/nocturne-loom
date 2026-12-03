@@ -1,44 +1,47 @@
 # DESIGN.md - Nocturne Loom (`nocturne-loom`)
 
-## 1. Overview & Purpose
-- **Plan ID**: `DP-NOCTURNE-LOOM-77a17e6a` (Planned at `2026-12-01T11:46:49.389960+00:00`)
-- **Intent**: 1980s World System Teletext incident broadcast studio
-- **Scroll & Stage Architecture**: `zero_scroll_paged` (Zero endless scrolling; max inner scroll ratio `<= 1.45x`).
+## 1. Overview & Brand Purpose
+- **Plan ID**: `DP-NOCTURNE-LOOM-77a17e6a`
+- **Intent**: 1980s World System Teletext (CEEFAX 40x24 mosaic packet framing + Hamming 8/4 error correction) incident-status and runbook broadcast studio.
+- **Scroll & Stage Architecture**: `zero_scroll_paged` (Locked `100dvh` viewport across phone, tablet, and desktop; zero vertical page scroll).
 
-## 2. Unique Brand Palette (Non-Repeating Lineage)
-- **Canvas Ground**: `#0b1014`
-- **Primary Accent**: `#7df9a6`
-- **Uniqueness Guarantee**: Registered in `design_lineage_uniqueness.canonical.json` with zero collision against all sibling Inception Engine surfaces and zero banned templates.
+## 2. Color Palette & Functional Tints
+- **Canvas Ground (`--plum-obsidian`)**: `#130E18` (Obsidian Plum)
+- **Surface Elevated (`--velvet-smoked`)**: `#1D1526` (Smoked Velvet)
+- **Raised Control (`--velvet-raised`)**: `#261C32`
+- **Primary Accent (`--phosphor-lime`)**: `#C6F953` (Phosphor Lime)
+- **Fault / Alert Accent (`--signal-coral`)**: `#FF6B57` (Signal Coral)
+- **Primary Ink (`--warm-bone`)**: `#F2EFE9` (Warm Bone, `>= 12:1` contrast on Obsidian Plum)
+- **Secondary Ink (`--bone-muted`)**: `rgba(242, 239, 233, 0.72)`
+- **Structural Hairline (`--hairline`)**: `rgba(242, 239, 233, 0.15)`
 
-## 3. Typography Pairing
-- **Display Font**: `Red Hat Display`
-- **UI & Body Font**: `Red Hat Text`
-- **Telemetry / Tabular Mono**: `IBM Plex Mono` (`font-variant-numeric: tabular-nums`)
+## 3. Typography (Display, Body & Telemetry)
+- **Display Font**: `Syne` (Weights `600, 700, 800`, tight `-0.02em` tracking)
+- **Editorial / Body Font**: `Fraunces` (Optical serif `500, 700` for human-readable slate guidance)
+- **Telemetry / Tabular Mono**: `Azeret Mono` (`400, 500, 600, 700`, `font-variant-numeric: tabular-nums` for 40x24 CRT cells and Hamming hex nibbles)
 
-## 4. Screen-Space Budgets (Phone-First + Desktop)
-- **iPhone Safari Real Visible (`390 x 664`)**:
-  - Top Header: `<= 52px` tall, max `2` horizontal clusters (`minmax(0,1fr) auto`), ellipsis guard, zero colliding center pills.
-  - Controls / Filter Strip: `<= 48px` tall using `bottom_sheet` (never multi-row pill walls).
-  - Bottom Navigation: `<= 56px` tall with full stage clearance (zero card occlusion).
-  - Primary Content Stage: `>= 88.8%` of screen height visible immediately on Screen 1 without scrolling.
-- **Desktop Studio (`1440 x 900`)**:
-  - Top Header: `<= 58px` tall; Primary Workbench `>= 78.0%` of viewport height.
+## 4. Layout & Grid Schema
+- **Mobile Portrait (`390 x 844`) & Tablet (`768 x 1024`)**:
+  - Locked `100dvh` shell with compact 2-slot header (`<= 52px`), zero colliding center pills, and responsive segmented pane switcher (`Compose` | `CRT Monitor` | `Hamming Lab`) at `<= 900px` so the primary stage fills the viewport without vertical scrolling.
+- **Desktop Studio (`1280 x 800` / `1920 x 1080`)**:
+  - Asymmetric 2-column Broadcast Desk (`minmax(310px, 0.95fr) minmax(360px, 1.25fr)`), Fibonacci spacing (`4, 8, 13, 21, 34px`), and slide-over Packet Inspector & Settings drawers.
 
-## 5. Elevation & Borders
-- Hairline structural borders (`1px solid`), subtle layered elevation, high-contrast readable text (`>= 7:1` primary copy).
+## 5. Elevation & Shadows
+- Tactile `1px solid` structural hairlines (`rgba(242, 239, 233, 0.15)`), subtle radial phosphor bloom behind the CRT bezel, and high-contrast focal rings (`2px solid #C6F953`).
 
-## 6. Shapes & Touch Ergonomics
-- Every interactive button, chip, tab, and close trigger enforces `min-height: 44px; min-width: 44px` on touch devices (`touch-action: manipulation`).
+## 6. Shapes & Border Radii
+- Shell & Panel Radii: `10px` to `12px`; Controls & Hamming Byte Cells: `6px` to `8px`; Parity Status Pill: `999px`.
+- Touch Ergonomics: Every interactive button, Fastext key, Hamming cell, and drawer close trigger enforces `min-height: 44px; min-width: 44px` (`touch-action: manipulation`).
 
-## 7. Motion & Transitions
-- Curtain footer: Live spring-damped motion, drag/scrub interaction, animated transitions
-- Compositor-only (`transform`, `opacity`), `<= 240ms`, full `@media (prefers-reduced-motion: reduce)` support.
+## 7. Motion Curves & Springs
+- **Calibration Curve**: `cubic-bezier(0.22, 1, 0.36, 1)` (`180ms` compositor-only `transform` and `opacity`; zero `transition: all`, zero `scale(0)`).
+- **Live Kinetic Layer**: Continuous `requestAnimationFrame` CRT phosphor scanline sweep and live Hamming parity visual feedback, honoring `@media (prefers-reduced-motion: reduce)`.
 
-## 8. Plain-English Copy Law
-- Warm, direct human language. Zero developer codes, zero spaced em-dashes, and zero desktop keyboard instructions (`Press /`, `Click`, `Hover`) shown on mobile touch screens.
+## 8. Brand Voice & Copy Guidelines
+- Direct, warm, plain-English operational language. Zero internal diagnostics, zero em-dashes, and zero desktop-only hover instructions on touch screens.
 
-## 9. Interactive Control & State Inventory
-- `Primary Stage Interactive Controls (zero dead buttons)`
-- `Slide-Over / Bottom-Sheet Settings & Filter Drawer (open, apply, reset, Escape/backdrop close)`
-- `Bounded Deck / View Switcher (zero endless scroll)`
-- `LocalStorage State Persistence across reloads`
+## 9. Component Taxonomy
+- **Masthead**: Brand lockup, live parity status pill, Packet Inspector trigger, Settings trigger.
+- **Incident Broadcast Desk**: Page/Severity/Headline/Subsystems/Notes inputs, Sample & Compile actions, interactive Hamming 8/4 8-byte strip (click any byte to inject/inspect bit error).
+- **40x24 Midnight Phosphor CRT**: Live `<canvas>` renderer with 2x3 sixel mosaic banner, pristine `activePreset = 'none'` first-time slate, and Fastext `[R][G][Y][C]` action rail.
+- **Slide-Over Drawers & LocalStorage**: Packet Inspector (`.tti` + Hamming syndrome table), Settings (CRT scanline toggle, AI compiler mode, Reset Slate) persisted across reloads via `localStorage`.

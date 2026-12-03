@@ -1,117 +1,41 @@
 {
-  "schema": "https://pen.dev/schemas/v2.1/document.pen.json",
-  "engine": "Atelier OpenDesign (:5250) + Inception Design (:5460)",
+  "version": "2.26",
+  "$schema": "https://pen.dev/schemas/v2.26/document.pen.json",
+  "schema": "https://pen.dev/schemas/v2.26/document.pen.json",
   "penId": "pen_nocturne_loom",
-  "planId": "DP-NOCTURNE-LOOM-aeada542",
+  "planId": "DP-NOCTURNE-LOOM-77a17e6a",
   "title": "Nocturne Loom",
-  "savedAt": "2026-11-27T10:36:17.310425+00:00",
+  "savedAt": "2026-12-03T14:35:00+00:00",
   "preservedFonts": [
-    "Archivo",
-    "Archivo",
-    "IBM Plex Mono"
+    "Syne",
+    "Fraunces",
+    "Azeret Mono"
   ],
   "palette": {
-    "canvas": "#ff8126",
-    "accent": "#de194b"
+    "canvas": "#130E18",
+    "surface": "#1D1526",
+    "accent": "#C6F953",
+    "alert": "#FF6B57",
+    "ink": "#F2EFE9"
   },
   "frames": [
     {
-      "frameId": "iphone-safari-nocturne-loom-390x664",
-      "frameName": "Real iPhone Safari Visible Viewport (390x664)",
+      "frameId": "mobile-nocturne-loom-390x844",
+      "frameName": "Mobile Broadcast Studio (390x844)",
       "x": 0,
       "y": 0,
       "width": 390,
-      "height": 664,
-      "viewport": "390x664",
-      "children": [
-        {
-          "id": "mobile-header",
-          "type": "frame",
-          "role": "header",
-          "name": "Compact 2-Slot Mobile Header",
-          "x": 0,
-          "y": 0,
-          "width": 390,
-          "height": 48,
-          "maxItems": 2,
-          "overflowRule": "grid-template-columns: minmax(0,1fr) auto; ellipsis title; zero center badges"
-        },
-        {
-          "id": "mobile-compact-bar",
-          "type": "frame",
-          "role": "controls",
-          "name": "1-Row Search + Filter Bottom-Sheet Trigger",
-          "x": 0,
-          "y": 48,
-          "width": 390,
-          "height": 42,
-          "filterStrategy": "bottom_sheet"
-        },
-        {
-          "id": "mobile-primary-stage",
-          "type": "frame",
-          "role": "primary-stage",
-          "name": "Primary Zero-Scroll Stage (zero_scroll_paged)",
-          "x": 0,
-          "y": 90,
-          "width": 390,
-          "height": 520,
-          "viewportSharePct": 78.3
-        },
-        {
-          "id": "mobile-bottom-nav",
-          "type": "frame",
-          "role": "navigation",
-          "name": "Safe-Area Bottom Tab Bar (Non-Occluding)",
-          "x": 0,
-          "y": 610,
-          "width": 390,
-          "height": 54
-        }
-      ]
+      "height": 844,
+      "viewport": "390x844"
     },
     {
-      "frameId": "desktop-studio-nocturne-loom-1440x900",
-      "frameName": "Desktop Studio Viewport (1440x900)",
+      "frameId": "desktop-studio-nocturne-loom-1280x800",
+      "frameName": "Desktop Studio Viewport (1280x800)",
       "x": 460,
       "y": 0,
-      "width": 1440,
-      "height": 900,
-      "viewport": "1440x900",
-      "children": [
-        {
-          "id": "desktop-header",
-          "type": "frame",
-          "role": "header",
-          "name": "Desktop Command Header",
-          "x": 0,
-          "y": 0,
-          "width": 1440,
-          "height": 56
-        },
-        {
-          "id": "desktop-primary-workbench",
-          "type": "frame",
-          "role": "primary-stage",
-          "name": "Desktop Workbench Stage (zero_scroll_paged)",
-          "x": 0,
-          "y": 56,
-          "width": 1440,
-          "height": 844,
-          "viewportSharePct": 93.8
-        },
-        {
-          "id": "desktop-slideover-drawer",
-          "type": "frame",
-          "role": "overlay-drawer",
-          "name": "Contextual Slide-Over Inspector & Settings Drawer",
-          "x": 960,
-          "y": 0,
-          "width": 480,
-          "height": 900,
-          "defaultHidden": true
-        }
-      ]
+      "width": 1280,
+      "height": 800,
+      "viewport": "1280x800"
     }
   ]
 }

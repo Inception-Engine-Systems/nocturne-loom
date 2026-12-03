@@ -61,7 +61,7 @@ export async function composeIncidentBroadcast({
     let session = null;
     try {
       const avail = typeof api.availability === 'function' ? await api.availability() : 'available';
-      if (avail !== 'unavailable' && avail !== 'no') {
+      if (avail === 'available' || avail === 'readily') {
         session = await api.create({
           systemPrompt:
             'Compress an operations incident into terse 1980s CEEFAX Teletext prose. Return JSON with summary (<=110 chars) and runbookSteps (array of 3 steps <=35 chars each).',

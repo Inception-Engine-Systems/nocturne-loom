@@ -1,0 +1,57 @@
+{
+  "schema_version": "2.0.0",
+  "plan_id": "DP-NOCTURNE-LOOM-77a17e6a",
+  "slug": "nocturne-loom",
+  "title": "Nocturne Loom",
+  "intent": "1980s World System Teletext incident broadcast studio",
+  "planned_at": "2026-12-01T11:46:49.389960+00:00",
+  "planned_epoch": 1796125609,
+  "app_dir": ".",
+  "lineage": {
+    "product": "nocturne-loom",
+    "bg": "#130E18",
+    "surface": "#1D1526",
+    "accent": "#C6F953",
+    "alert": "#FF6B57",
+    "ink": "#F2EFE9",
+    "display_font": "Syne",
+    "body_font": "Fraunces",
+    "mono_font": "Azeret Mono",
+    "topology": "Asymmetric Broadcast Desk with live 40x24 CRT canvas, interactive Hamming 8/4 bit-flip lab, Fastext rail, and slide-over Packet Inspector and Settings drawers.",
+    "motion_engine": "Compositor-only spring transitions and requestAnimationFrame CRT phosphor scanline sweep",
+    "surface_path": "web/index.html",
+    "claimed_at": "2026-12-01T11:46:49.388876+00:00"
+  },
+  "scroll_architecture": "zero_scroll_paged",
+  "screen_budgets": {
+    "iphone_safari_390x664": {
+      "viewport": [390, 664],
+      "header_max_px": 52,
+      "header_planned_px": 48,
+      "header_max_items": 2,
+      "controls_strip_max_px": 48,
+      "controls_planned_px": 44,
+      "filter_strategy": "bottom_sheet",
+      "bottom_nav_max_px": 56,
+      "bottom_nav_planned_px": 52,
+      "chrome_total_pct": 14.0,
+      "primary_stage_min_pct": 80.0,
+      "max_inner_scroll_screens": 1.0,
+      "forbid_desktop_copy_on_touch": true
+    },
+    "desktop_1440x900": {
+      "viewport": [1440, 900],
+      "header_max_px": 58,
+      "primary_stage_min_pct": 78.0,
+      "max_inner_scroll_screens": 1.0
+    }
+  },
+  "interactive_controls": [
+    "Incident Broadcast Composer & Compile Action",
+    "Load Sample Broadcast & Clean First-Time Slate",
+    "Interactive Hamming 8/4 Byte Strip, Noise Injector & Frame Healer",
+    "Fastext Action Rail ([R] Cycle, [G] Heal, [Y] Packets, [C] Export .TTI)",
+    "Slide-Over Packet Inspector & CRT Settings Drawers",
+    "LocalStorage State Persistence across reloads"
+  ]
+}
